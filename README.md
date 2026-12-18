@@ -7,8 +7,6 @@ import java.nio.charset.Charset;
 import java.nio.file.*;
 
 public class GuiIDE {
-
-    // 원래 FileReader/FileWriter가 쓰던 기본 인코딩을 그대로 유지
     private static final Charset CS = Charset.defaultCharset();
 
     private final JTextField openField = new JTextField(14), saveField = new JTextField(14);
@@ -96,7 +94,7 @@ public class GuiIDE {
         result.setCaretPosition(0);
     }
 
-    /** 현재 파일을 바꾸고 수정/컴파일 상태를 초기화 */
+    / 현재 파일을 바꾸고 수정/컴파일 상태를 초기화 /
     void state(String newFile) {
         file = newFile;
         modified = false;
